@@ -1,0 +1,10 @@
+course_id,course_title,skill_name,difficulty_level,estimated_hours
+101,Foundations of Study Skills,core_academic_skill,Beginner,4
+102,Focused Learning & Time Discipline,core_academic_skill,Beginner,5
+103,Memory & Retention Booster,core_academic_skill,Beginner,4
+201,Applied Learning & Practice Sessions,core_academic_skill,Intermediate,6
+202,Problem Solving & Concept Reinforcement,core_academic_skill,Intermediate,6
+203,Exam Readiness & Strategy Training,core_academic_skill,Intermediate,5
+301,Advanced Concept Mastery Workshop,core_academic_skill,Advanced,8
+302,High Performance Study Optimization,core_academic_skill,Advanced,7
+303,Performance Analytics & Self-Improvement Track,core_academic_skill,Advanced,6

@@ -1,0 +1,13 @@
+pandas
+sqlalchemy
+psycopg2-binary
+fastapi
+uvicorn
+streamlit
+feast
+pyarrow
+scikit-learn
+great_expectations
+mlflow
+kaggle
+plotly

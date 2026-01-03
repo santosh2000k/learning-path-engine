@@ -1,0 +1,14 @@
+[18:52:44]  Starting Learning Path Engine batch pipeline
+[18:52:44] Project path: C:\Users\sagni\Desktop\learning-path-engine
+[18:52:44]  Virtual environment detected
+[18:52:44] Activating virtual environment...
+[18:52:44] Python: Python 3.13.5
+[18:52:44]  Kaggle dataset found
+[18:52:44]  Running ETL pipeline...
+[18:52:45]  ETL completed
+[18:52:45]  Building Gold-layer features...
+[18:52:49]  Feature generation completed
+[18:52:49] 🤖 Generating recommendations...
+[18:52:51]  Recommendations generated
+[18:52:51] Pipeline finished successfully!
+[18:52:51] Log saved to: logs\pipeline_2026-01-03_18-52-44.log

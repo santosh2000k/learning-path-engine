@@ -1,0 +1,7 @@
+project: learning_path_engine
+registry: registry.db
+provider: local
+online_store:
+  type: sqlite
+offline_store:
+  type: file
